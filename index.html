@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammed Ajmal - Portfolio</title>
+    <meta name="description" content="Portfolio of Muhammed Ajmal, Frontend JavaScript Angular Developer and Python Backend Developer.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Boxicons for standard icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="loader">
+        <div class="loader-content">
+            <div class="loader-ring"></div>
+            <div class="loader-ring"></div>
+            <div class="loader-ring"></div>
+            <span class="loader-text">Loading Universe...</span>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-glow" id="cursor-glow"></div>
+    <div class="cursor-dot" id="cursor-dot"></div>
+
+    <!-- Scroll Progress -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar" id="scroll-progress"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="logo">
+                <span class="logo-text">A<span class="highlight">j</span>mal</span>
+                <span class="logo-dot"></span>
+            </a>
+            <div class="nav-links">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-btn">Contact Me</a>
+            </div>
+            <div class="hamburger">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Canvas for Particles/Background -->
+    <canvas id="bg-canvas"></canvas>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <!-- Floating Tech Icons (controlled by JS) -->
+            <div id="floating-icons">
+                <i class='bx bxl-angular floating-icon i-1'></i>
+                <i class='bx bxl-javascript floating-icon i-2'></i>
+                <i class='bx bxl-python floating-icon i-3'></i>
+                <i class='bx bxl-django floating-icon i-4'></i>
+            </div>
+            
+            <div class="hero-content reveal">
+                <p class="greeting">Hi, I am</p>
+                <h1 class="main-title">
+                    Muhammed <span class="text-glow">Ajmal</span>
+                </h1>
+                <h2 class="subtitle">
+                    <span id="typing-text"></span><span class="cursor">|</span>
+                </h2>
+                <p class="tagline">
+                    Building modern web experiences with Angular, JavaScript, and scalable python backend systems.
+                </p>
+                
+                <div class="cta-group">
+                    <a href="#projects" class="btn btn-primary glow-effect">View My Work</a>
+                    <a href="#" class="btn btn-secondary glass-effect">Download CV</a>
+                </div>
+            </div>
+
+            <!-- Scroll indicator -->
+            <a href="#about" class="scroll-indicator">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <span class="scroll-text">Scroll Down</span>
+            </a>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section pt-section">
+            <div class="container reveal">
+                <div class="section-header">
+                    <h2 class="section-title">About <span class="highlight">Me</span></h2>
+                    <div class="line-decorator"></div>
+                </div>
+                
+                <div class="about-content glass-panel glow-border">
+                    <div class="about-text">
+                        <p class="lead-text">
+                            I am a passionate developer skilled in <span class="highlight text-glow">Angular, JavaScript, Python, Django, Django REST Framework, and PostgreSQL</span>.
+                        </p>
+                        <p>
+                            With a strong foundation in both frontend interfaces and backend scalable systems, I specialize in building end-to-end web applications. My experience ranges from crafting modern, responsive user interfaces to designing robust REST APIs and secure authentication systems.
+                        </p>
+                        <p>
+                            I thrive on problem-solving, debugging complex logic, and seamlessly integrating APIs to deliver high-performance solutions. Clean UI development and code efficiency are at the core of my workflow.
+                        </p>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat-box">
+                            <span class="stat-number counter" data-target="3">0</span>
+                            <span class="stat-label">Years of Code</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-number counter" data-target="15">0</span><span class="stat-plus">+</span>
+                            <span class="stat-label">Projects Built</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section pt-section">
+            <div class="container reveal">
+                <div class="section-header">
+                    <h2 class="section-title">Technical <span class="highlight">Arsenal</span></h2>
+                    <div class="line-decorator"></div>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Frontend -->
+                    <div class="skill-category glass-card">
+                        <div class="category-icon">
+                            <i class='bx bx-code-alt'></i>
+                        </div>
+                        <h3>Frontend</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Angular</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">TypeScript</span>
+                            <span class="skill-tag">HTML5</span>
+                            <span class="skill-tag">CSS3</span>
+                            <span class="skill-tag">Responsive Design</span>
+                            <span class="skill-tag">API Integration</span>
+                        </div>
+                    </div>
+
+                    <!-- Backend -->
+                    <div class="skill-category glass-card">
+                        <div class="category-icon">
+                            <i class='bx bx-server'></i>
+                        </div>
+                        <h3>Backend</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">Django</span>
+                            <span class="skill-tag">DRF</span>
+                            <span class="skill-tag">REST APIs</span>
+                            <span class="skill-tag">JWT</span>
+                            <span class="skill-tag">PostgreSQL</span>
+                            <span class="skill-tag">MySQL</span>
+                            <span class="skill-tag">SQLite</span>
+                        </div>
+                    </div>
+
+                    <!-- Tools -->
+                    <div class="skill-category glass-card">
+                        <div class="category-icon">
+                            <i class='bx bx-wrench'></i>
+                        </div>
+                        <h3>Tools & Others</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Git</span>
+                            <span class="skill-tag">Postman</span>
+                            <span class="skill-tag">Zoho Analytics</span>
+                            <span class="skill-tag">Zoho Forms</span>
+                            <span class="skill-tag">Zoho SalesIQ</span>
+                            <span class="skill-tag">Zoho Mail</span>
+                            <span class="skill-tag">Zoho Creation</span>
+                            <span class="skill-tag">Odoo</span>
+                            <span class="skill-tag">Communication</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="exp-section pt-section">
+            <div class="container reveal">
+                <div class="section-header">
+                    <h2 class="section-title">My <span class="highlight">Journey</span></h2>
+                    <div class="line-decorator"></div>
+                </div>
+
+                <div class="timeline">
+                    <!-- Timeline Item -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <div class="timeline-date">02/2026 – Present</div>
+                            <h3 class="role">Python Backend Developer Intern</h3>
+                            <h4 class="company">Febno Technologies, Malappuram</h4>
+                            <ul class="responsibilities">
+                                <li><i class='bx bx-chevron-right'></i> Developed backend modules using Python, Django, and DRF.</li>
+                                <li><i class='bx bx-chevron-right'></i> Built and optimized scalable RESTful APIs.</li>
+                                <li><i class='bx bx-chevron-right'></i> Implemented secure JWT authentication.</li>
+                                <li><i class='bx bx-chevron-right'></i> Worked with PostgreSQL database models and complex querying.</li>
+                                <li><i class='bx bx-chevron-right'></i> Improved overall system scalability and security.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section pt-section">
+            <div class="container reveal">
+                <div class="section-header">
+                    <h2 class="section-title">Featured <span class="highlight">Missions</span></h2>
+                    <div class="line-decorator"></div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card glass-card">
+                        <div class="project-image-wrapper">
+                            <div class="project-overlay">
+                                <a href="#" class="btn btn-outline btn-sm">Live Preview</a>
+                                <a href="#" class="btn btn-outline btn-sm"><i class='bx bxl-github' ></i> Source</a>
+                            </div>
+                            <img src="project-lms.png" alt="LMS Platform" class="project-image" onerror="this.src='data:image/svg+xml;charset=UTF-8,%3Csvg width=\'100%25\' height=\'100%25\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Crect width=\'100%25\' height=\'100%25\' fill=\'%23111827\'/%3E%3Ctext x=\'50%25\' y=\'50%25\' font-family=\'sans-serif\' font-size=\'20\' fill=\'%233b82f6\' text-anchor=\'middle\' dy=\'.3em\'%3EImage Placeholder%3C/text%3E%3C/svg%3E'">
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">LMS Platform</h3>
+                            <p class="project-desc">A full-featured learning management system with robust backend workflows.</p>
+                            <ul class="project-features">
+                                <li><i class='bx bxs-check-circle'></i> Courses & Mentor Support</li>
+                                <li><i class='bx bxs-check-circle'></i> Task Management</li>
+                                <li><i class='bx bxs-check-circle'></i> Secure Authentication & RBAC</li>
+                            </ul>
+                            <div class="project-tech">
+                                <span>Angular</span>
+                                <span>Django</span>
+                                <span>DRF</span>
+                                <span>PostgreSQL</span>
+                                <span>JWT</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card glass-card">
+                        <div class="project-image-wrapper">
+                            <div class="project-overlay">
+                                <a href="#" class="btn btn-outline btn-sm">Live Preview</a>
+                                <a href="#" class="btn btn-outline btn-sm"><i class='bx bxl-github' ></i> Source</a>
+                            </div>
+                            <img src="project-turf.png" alt="Smart Turf Booking" class="project-image" onerror="this.src='data:image/svg+xml;charset=UTF-8,%3Csvg width=\'100%25\' height=\'100%25\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Crect width=\'100%25\' height=\'100%25\' fill=\'%23111827\'/%3E%3Ctext x=\'50%25\' y=\'50%25\' font-family=\'sans-serif\' font-size=\'20\' fill=\'%238b5cf6\' text-anchor=\'middle\' dy=\'.3em\'%3EImage Placeholder%3C/text%3E%3C/svg%3E'">
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">Smart Turf Booking System</h3>
+                            <p class="project-desc">Real-time turf slot booking system with integrated Google authentication.</p>
+                            <ul class="project-features">
+                                <li><i class='bx bxs-check-circle'></i> Slot Booking & Match Joining</li>
+                                <li><i class='bx bxs-check-circle'></i> Google OAuth Authentication</li>
+                                <li><i class='bx bxs-check-circle'></i> Real-time Responsive Interface</li>
+                            </ul>
+                            <div class="project-tech">
+                                <span>Angular</span>
+                                <span>Django</span>
+                                <span>OAuth</span>
+                                <span>SQLite</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section pt-section">
+            <div class="container reveal">
+                <div class="section-header">
+                    <h2 class="section-title">Initiate <span class="highlight">Contact</span></h2>
+                    <div class="line-decorator"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info glass-card">
+                        <h3>Let's build something out of this world!</h3>
+                        <p>I am currently open to new opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!</p>
+                        
+                        <div class="contact-methods">
+                            <a href="mailto:muhammed.ajjmal.t@gmail.com" class="contact-item">
+                                <div class="icon-box"><i class='bx bxs-envelope'></i></div>
+                                <span>muhammed.ajjmal.t@gmail.com</span>
+                            </a>
+                            <a href="tel:+918590966165" class="contact-item">
+                                <div class="icon-box"><i class='bx bxs-phone'></i></div>
+                                <span>+91 8590966165</span>
+                            </a>
+                            <div class="contact-item">
+                                <div class="icon-box"><i class='bx bxs-map'></i></div>
+                                <span>Wayanad, Kerala</span>
+                            </div>
+                        </div>
+
+                        <div class="social-links">
+                            <a href="#" class="social-btn"><i class='bx bxl-github' ></i></a>
+                            <a href="#" class="social-btn"><i class='bx bxl-linkedin' ></i></a>
+                            <a href="mailto:muhammed.ajjmal.t@gmail.com" class="social-btn"><i class='bx bxs-envelope' ></i></a>
+                        </div>
+                    </div>
+
+                    <form class="contact-form glass-card" id="contact-form" onsubmit="event.preventDefault();">
+                        <div class="form-group row">
+                            <div class="input-wrapper">
+                                <input type="text" id="name" required placeholder=" ">
+                                <label for="name">Your Name</label>
+                            </div>
+                            <div class="input-wrapper">
+                                <input type="email" id="email" required placeholder=" ">
+                                <label for="email">Your Email</label>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <div class="input-wrapper">
+                                <input type="text" id="subject" required placeholder=" ">
+                                <label for="subject">Subject</label>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <div class="input-wrapper">
+                                <textarea id="message" rows="5" required placeholder=" "></textarea>
+                                <label for="message">Message</label>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary glow-effect btn-block">Send Transmission <i class='bx bx-send'></i></button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Muhammed Ajmal. Built for the future.</p>
+        </div>
+    </footer>
+
+    <!-- Three.js for Particle Network / Anti Gravity effect -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
